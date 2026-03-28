@@ -1,0 +1,32 @@
+class X100{
+
+   public static void main(String[] Bike){
+	   
+	      //Datatype varibaleName/ref name =value/data;
+		  
+		     String manufacturer="XL100 styles looking bike";
+			 
+			 String brandName="XL100";   
+
+   int size=90;
+   float price=49000.00f;
+   long phoneNumber=6362626763l;
+   Double average=71.0023034;
+   
+   System.out.println("Bike Size :"+size);
+   System.out.println("Bike price:"+price);
+   System.out.println("costumer Phone Number :"+phoneNumber);
+   System.out.println("Bike Price Average :"+average);
+   System.out.println("Manufacture Name :"+manufacturer);
+   System.out.println("Brand Name :"+brandName);
+  
+
+
+   
+   
+   
+   }
+
+
+}
+
